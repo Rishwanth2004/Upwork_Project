@@ -1,0 +1,495 @@
+/* UnifiedInbox.css - Ant Design Integration */
+
+/* Custom styles for the unified inbox */
+.unified-inbox {
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+
+/* Header gradient background */
+.ant-layout-header {
+  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%) !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Card styling */
+.ant-card {
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border: 1px solid #f0f0f0;
+}
+
+.ant-card-head {
+  border-bottom: 1px solid #f0f0f0;
+  background: #fafafa;
+  border-radius: 12px 12px 0 0;
+}
+
+.ant-card-head-title {
+  font-weight: 600;
+  color: #262626;
+}
+
+/* Tab styling */
+.ant-tabs-tab {
+  border-radius: 8px 8px 0 0;
+  margin-right: 8px;
+  padding: 12px 20px;
+  transition: all 0.3s ease;
+}
+
+.ant-tabs-tab:hover {
+  background: #f5f5f5;
+}
+
+.ant-tabs-tab-active {
+  background: #1890ff;
+  color: white;
+}
+
+.ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: white;
+}
+
+.ant-tabs-tab-active .anticon {
+  color: white;
+}
+
+/* Badge styling */
+.ant-badge-count {
+  background: #ff4d4f;
+  box-shadow: 0 0 0 1px #fff;
+}
+
+/* List item styling */
+.ant-list-item {
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.ant-list-item:hover {
+  background: #fafafa;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Avatar styling */
+.ant-avatar {
+  border: 2px solid #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Tag styling */
+.ant-tag {
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Form styling */
+.ant-form-item-label > label {
+  font-weight: 500;
+  color: #262626;
+}
+
+.ant-input,
+.ant-select-selector,
+.ant-input-number {
+  border-radius: 8px;
+  border: 1px solid #d9d9d9;
+  transition: all 0.3s ease;
+}
+
+.ant-input:focus,
+.ant-select-focused .ant-select-selector,
+.ant-input-number:focus {
+  border-color: #1890ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+/* Button styling */
+.ant-btn {
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.ant-btn-primary {
+  background: #1890ff;
+  border-color: #1890ff;
+  box-shadow: 0 2px 4px rgba(24, 144, 255, 0.3);
+}
+
+.ant-btn-primary:hover {
+  background: #40a9ff;
+  border-color: #40a9ff;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(24, 144, 255, 0.4);
+}
+
+/* Select dropdown styling */
+.ant-select-item {
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin: 2px 8px;
+}
+
+.ant-select-item-option-selected {
+  background: #e6f7ff;
+  color: #1890ff;
+}
+
+/* Empty state styling */
+.ant-empty {
+  padding: 40px 20px;
+}
+
+.ant-empty-description {
+  color: #8c8c8c;
+  font-size: 14px;
+}
+
+/* Loading spinner */
+.ant-spin-container {
+  min-height: 200px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .ant-layout-header {
+    padding: 0 16px;
+  }
+  
+  .ant-layout-content {
+    padding: 16px;
+  }
+  
+  .ant-card {
+    margin-bottom: 16px;
+  }
+  
+  .ant-tabs-tab {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+  
+  .ant-list-item {
+    padding: 12px;
+  }
+  
+  .ant-avatar {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 576px) {
+  .ant-layout-header .ant-typography {
+    font-size: 16px;
+  }
+  
+  .ant-card-head-title {
+    font-size: 14px;
+  }
+  
+  .ant-tabs-tab {
+    padding: 6px 8px;
+    margin-right: 4px;
+  }
+  
+  .ant-form-item {
+    margin-bottom: 16px;
+  }
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ant-list-item {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Platform-specific colors */
+.platform-whatsapp {
+  color: #25D366;
+}
+
+.platform-instagram {
+  color: #E4405F;
+}
+
+.platform-email {
+  color: #4285F4;
+}
+
+/* Custom scrollbar */
+.ant-list {
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.ant-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ant-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.ant-list::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.ant-list::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Message status indicators */
+.message-unread {
+  background: #f6ffed;
+  border-left: 4px solid #52c41a;
+}
+
+.message-read {
+  background: transparent;
+}
+
+/* Typography improvements */
+.ant-typography {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+}
+
+.ant-typography h3 {
+  color: #262626;
+  font-weight: 600;
+}
+
+/* Space component improvements */
+.ant-space {
+  width: 100%;
+}
+
+.ant-space-vertical {
+  width: 100%;
+}
+
+/* Divider styling */
+.ant-divider {
+  margin: 16px 0;
+  border-color: #f0f0f0;
+}
+
+/* Card extra actions */
+.ant-card-extra {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Badge positioning */
+.ant-badge {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Form validation styling */
+.ant-form-item-has-error .ant-input,
+.ant-form-item-has-error .ant-select-selector {
+  border-color: #ff4d4f;
+}
+
+.ant-form-item-has-error .ant-input:focus,
+.ant-form-item-has-error .ant-select-focused .ant-select-selector {
+  border-color: #ff4d4f;
+  box-shadow: 0 0 0 2px rgba(255, 77, 79, 0.2);
+}
+
+/* Success message styling */
+.ant-message-success .anticon {
+  color: #52c41a;
+}
+
+/* Loading states */
+.ant-spin-dot {
+  color: #1890ff;
+}
+
+/* Custom focus states */
+.ant-btn:focus,
+.ant-input:focus,
+.ant-select:focus {
+  outline: none;
+}
+
+/* Reply form styling */
+.reply-form-card {
+  animation: slideDown 0.3s ease-out;
+  border-left: 4px solid #1890ff;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* List item actions */
+.ant-list-item-action {
+  margin-left: 16px;
+}
+
+.ant-list-item-action li {
+  padding: 0 8px;
+}
+
+/* Reply button styling */
+.reply-button {
+  transition: all 0.3s ease;
+  opacity: 0.7;
+}
+
+.reply-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  opacity: 1;
+}
+
+/* Message item hover effects */
+.ant-list-item:hover .reply-button {
+  opacity: 1;
+}
+
+/* Conversation thread styling */
+.conversation-thread {
+  margin-left: 64px;
+  margin-bottom: 8px;
+}
+
+.reply-message {
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-left: 3px solid #1890ff;
+  transition: all 0.3s ease;
+  animation: slideIn 0.3s ease-out;
+}
+
+.reply-message:hover {
+  background: #f1f3f4;
+  transform: translateX(2px);
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Reply form positioning */
+.reply-form-container {
+  margin: 0 0 16px 64px;
+  animation: slideDown 0.3s ease-out;
+}
+
+/* Thread connection line */
+.thread-connector {
+  position: relative;
+}
+
+.thread-connector::before {
+  content: '';
+  position: absolute;
+  left: -32px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, #1890ff, transparent);
+  opacity: 0.3;
+}
+
+/* Reply avatar styling */
+.reply-avatar {
+  border: 2px solid #fff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Platform-specific reply colors */
+.reply-whatsapp {
+  border-left-color: #25D366 !important;
+}
+
+.reply-instagram {
+  border-left-color: #E4405F !important;
+}
+
+.reply-email {
+  border-left-color: #4285F4 !important;
+}
+
+/* Improved spacing */
+.ant-row {
+  margin: 0;
+}
+
+.ant-col {
+  padding: 0;
+}
+
+/* Card body padding */
+.ant-card-body {
+  padding: 24px;
+}
+
+/* List meta styling */
+.ant-list-item-meta-title {
+  margin-bottom: 4px;
+}
+
+.ant-list-item-meta-description {
+  color: #595959;
+}
+
+/* Tag color variations */
+.ant-tag-green {
+  background: #f6ffed;
+  border-color: #b7eb8f;
+  color: #389e0d;
+}
+
+.ant-tag-red {
+  background: #fff2f0;
+  border-color: #ffccc7;
+  color: #cf1322;
+}
+
+.ant-tag-blue {
+  background: #e6f7ff;
+  border-color: #91d5ff;
+  color: #0958d9;
+}
