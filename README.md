@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Unified Inbox - Multi-Platform Messaging Application
 
 A modern, professional unified inbox application that consolidates messages from WhatsApp, Instagram, and Email into a single, intuitive interface with real-time messaging capabilities and conversation threading.
